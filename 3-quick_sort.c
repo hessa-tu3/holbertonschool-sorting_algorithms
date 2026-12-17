@@ -11,6 +11,9 @@ static void swap_values(int *array, size_t left, size_t right, size_t size)
 {
 	int temp;
 
+	if (array[left] == array[right])
+		return;
+
 	temp = array[left];
 	array[left] = array[right];
 	array[right] = temp;
